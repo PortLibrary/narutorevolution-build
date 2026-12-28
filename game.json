@@ -1,0 +1,13 @@
+{
+  "repo": "NarutoStormRevolutioniOS",
+  "revision": "62314b85b94aeef71ac280f746fa3cf957b0545a",
+  "title": "Naruto Shippuden: Ultimate Ninja Storm Revolution",
+  "disc": "1",
+  "media": "29E320A9",
+  "files": [
+    {
+      "path": "Default.xex",
+      "sha256": "b9fd8ac231a96560db2b54340880f2c3d7e8d4cd4cfa1153112077f2fa8af777"
+    }
+  ]
+}
